@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced RAG Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>RAG Agent System</h1>
+            <p>Powered by Gemini 2.5 & Multi-Agent Architecture</p>
+        </header>
+
+        <div class="main-interface">
+            <!-- Left Panel: Chat -->
+            <section class="chat-section">
+                <div id="responseArea" class="response-area">
+                    <div class="message ai">
+                        <span class="message-label">System</span>
+                        Welcome! I am ready to answer questions based on your knowledge base.
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <textarea id="queryInput" placeholder="Ask a question about the report..."></textarea>
+                    <button id="sendButton" onclick="sendQuery()">Send</button>
+                </div>
+            </section>
+
+            <!-- Right Panel: Metrics & Internals -->
+            <section class="metrics-section">
+                <h2>Live Agent Metrics</h2>
+                <div id="metricsArea">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Make a query to see judge evaluations and retrieval details here.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
