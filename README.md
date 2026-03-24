@@ -50,7 +50,3 @@ A professional Retrieval-Augmented Generation (RAG) system using Google's Gemini
 ├── main.py             # CLI version of the app
 └── requirements.txt    # Project dependencies
 ```
-
-## Screenshots
-
-*(Add screenshots here after running the app)*
